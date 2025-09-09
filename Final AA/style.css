@@ -1,0 +1,45 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.header {
+    background-color: rgb(39, 117, 117);
+    padding: 10px;
+    display: flex;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    margin-left: auto ;
+    margin-right: auto;
+    gap: 10px;
+}
+
+.header img {
+    width: 64px;
+    height: 64px;
+}
+
+.navactive a {
+    color: aqua;
+}
+
+.content{
+    margin-top: 10px;
+}
+
+.section1 {
+    display: flex;
+}
+
+
+.section2 {
+    display: flex;
+}
